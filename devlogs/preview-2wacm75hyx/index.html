@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>This Month at JaB: November 2026 | JaB Arcade</title>
+<meta name="description" content="The first This Month at JaB: Brad brings Lanky and a child's bedroom into Godot, and Jake explains our move from Unreal and shows off a zombies prototype.">
+<!-- PREVIEW: remove this robots line when moving the page to /devlogs/2026-11/ -->
+<meta name="robots" content="noindex, nofollow, noarchive">
+<link rel="canonical" href="https://jabarcade.com/devlogs/2026-11/">
+<link rel="icon" href="/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<meta name="theme-color" content="#c0281c">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="JaB Arcade">
+<meta property="og:title" content="This Month at JaB: November 2026">
+<meta property="og:description" content="Lanky, a child's bedroom, our move from Unreal to Godot and a zombies prototype.">
+<meta property="og:url" content="https://jabarcade.com/devlogs/2026-11/">
+<meta property="og:image" content="https://jabarcade.com/img/og-tmaj-2026-11.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/style.css">
+<style>html{padding-block:env(safe-area-inset-top,0px) env(safe-area-inset-bottom,0px);background:#0c0707;color:#f6f1f0;font-family:Consolas,"Courier New",monospace}body{margin:0}a{color:inherit}svg{width:1.25em;height:1.25em}</style>
+</head>
+<body>
+<header>
+  <div class="wrap hd">
+    <a class="brand" href="/"><img src="/img/logo.svg" alt="" width="40" height="40">JaB Arcade</a>
+    <button type="button" class="menu-btn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav" aria-label="Main">
+      <a href="/#games">Our Games</a>
+      <a href="/devlogs/" aria-current="page">Dev Logs</a>
+      <a href="/about/">About Us</a>
+      <a href="/contact/">Contact Us</a>
+    </nav>
+  </div>
+</header>
+
+<!-- [Page Banner: TMAJ banner with this date] -->
+<section class="tm-hero">
+  <div class="wrap">
+    <a class="back" href="/devlogs/">&larr; All dev logs</a>
+    <div class="tm-banner">
+      <span class="tm-disc"><img src="/img/logo.svg" alt="" width="80" height="80"></span>
+      <div class="tm-title">
+        <span class="eyebrow">Monthly dev log &middot; Issue 01</span>
+        <h1>This Month at <span class="r">JaB</span></h1>
+      </div>
+      <div class="tm-date" aria-label="November 2026"><span>Nov</span><strong>2026</strong></div>
+    </div>
+    <ul class="tm-meta">
+      <li><img src="/img/bradley.webp" alt="" width="28" height="28"><img src="/img/jake.webp" alt="" width="28" height="28">Bradley &amp; Jake</li>
+      <li>Posted 30/11/2026</li>
+      <li>About 8 min read</li>
+    </ul>
+  </div>
+</section>
+
+<main class="wrap tm">
+  <!-- Intro -->
+  <section class="tm-sec" id="intro">
+    <div class="tm-prose">
+      <p>Hello everyone, and welcome to the very first <strong>This Month at JaB!</strong> We could call it TMAJ... or TMAJaB? Eh, I'll find a prettier way of saying it. Maybe we'll just stick with This Month at JaB, haha.</p>
+      <p>Some of this will be in order, some of it is happening right now, and some of it might have even happened last month! The important thing is we don't tell you that, so we can pretend to be professional, yeah? <em>Oh wait...</em></p>
+      <p>Anyway... <strong>new website, new format, new opportunities!</strong> We've switched from the old weekly posts to a monthly one so we can include images and really show off how much we actually get done in a month.</p>
+      <p>So what have we been up to? Who's writing this? Is anyone actually going to visit the JaB website? All this and more... well, now!</p>
+      <p>This month, rather than working as one like we usually do, we've split off into two broad projects both aiming to get to grips with using Godot:</p>
+      <ul>
+        <li><strong>Jake</strong> has been learning a bit of AI coding by making his own little COD Zombies-style project, and seeing if AI can help with our future projects.</li>
+        <li><strong>Bradley</strong> (that's me) has been deep in Godot, learning how to import models, vertex painting and a bunch of other awesome 3D skills.</li>
+      </ul>
+      <p>Also, just to clarify, nothing in The Dark Delivers was made with AI. We only started experimenting with it after we'd finished that project. Anyway, let's start with how I've been playing around with AI, shall we?</p>
+    </div>
+  </section>
+
+  <section class="tm-sec" id="ai">
+    <div class="sh">
+      <span class="ico"><svg viewBox="0 0 24 24"><path d="M12 2l2.2 6.3L20.5 10.5l-6.3 2.2L12 19l-2.2-6.3L3.5 10.5l6.3-2.2z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z"/></svg></span>
+      <div><h2>Playing with AI</h2></div>
+    </div>
+    <div class="tm-below tm-above">
+      <div class="tm-video" data-yt="7fJC5CvVux0">
+        <button type="button" class="tm-play" aria-label="Play video: Old environment gameplay">
+          <img src="/img/devlogs/2026-11/old-env-poster.webp" alt="" width="720" height="720" loading="lazy">
+          <span class="tm-pbtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+        </button>
+        <a class="tm-yt" href="https://www.youtube.com/shorts/7fJC5CvVux0" target="_blank" rel="noopener">Old environment gameplay &middot; Watch on YouTube &rarr;</a>
+      </div>
+    </div>
+    <div class="tm-prose">
+      <p>A little while back, you may have seen that I had a play with AI. I'm an artist, so if the term <em>"vibe coding"</em> applies to anyone, it applies to me, haha.</p>
+      <p>I know a smidge of the language code uses, but I let Claude do a lot of the actual coding. I like to think we couldn't have got these little prototypes without my magnificent brain, but then again, we couldn't have got them without Claude either, so... eh?</p>
+      <p>Anyway, the point is I made a project with Claude, threw in some ideas I had lying around and, <strong>bish bash bosh</strong>, we've got ourselves the start of an environment and some gameplay!</p>
+      <p>Why am I telling you this if it was technically last month? Well, it's good context for why I did the next few projects.</p>
+    </div>
+  </section>
+
+  <section class="tm-sec" id="lanky">
+    <div class="sh">
+      <span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="3"/><path d="M10 9h4l.6 6H13l-.4 7h-1.2l-.4-7H9.4zM4 9.5h5v1.5H4zM15 9.5h5v1.5h-5z"/></svg></span>
+      <div><h2>Meet Lanky</h2></div>
+    </div>
+    <figure class="tm-fig">
+      <button type="button" class="tm-zoom"><img src="/img/devlogs/2026-11/lanky.webp" alt="Lanky, a tall thin character sculpt shown in a T-pose with close-ups of the face, hand and legs" width="1920" height="1080" loading="lazy"></button>
+      <figcaption>Lanky, mid-progress. Tap to view full size.</figcaption>
+    </figure>
+    <div class="tm-prose">
+      <p>Lanky is a project I'm working on to get a <strong>rigged, animated 3D character into Godot</strong>. It's similar to importing general assets, but if you know anything about getting 3D work into a game engine, you'll know this is something I have to learn, especially in a new engine!</p>
+      <p>Beyond importing, Lanky lets me experiment with more human-like creatures and practise key 3D artist skills like modelling, animating, texturing and, most excitingly, <strong>cloth simulations!</strong> That's right, I've been learning the devil's craft of simulations and... it's actually pretty fun!</p>
+      <p>On the Lanky model above, you can see creases made with cloth simulations using a Blender add-on called <strong>Simply Cloth 3</strong>. #NotAnAd, but I'd recommend it. Very fun!</p>
+      <p>He (or they, I guess, I haven't gendered them yet) was built for the game I've been playing around with, as a creature that'll appear in your room or at your window.</p>
+      <p>Lanky might look finished, but he definitely isn't. I still need to rework his texture, make his rig easier to animate with, and give him some good old final touches. I won't lie to you, halfway through the Lanky project I got distracted and moved on to my next one. Don't worry, <strong>Lanky will be finished!</strong> The next project is actually closely linked to him, since it's the environment I imagined him roaming.</p>
+    </div>
+  </section>
+
+  <section class="tm-sec" id="bedroom">
+    <div class="sh">
+      <span class="ico"><svg viewBox="0 0 24 24"><path d="M3 6h2v6h16v7h-2v-2H5v2H3z"/><path d="M6 9.5a2 2 0 1 1 4 0V11H6zM11 9h7a3 3 0 0 1 3 3H11z"/></svg></span>
+      <div><h2>The Child's Bedroom</h2></div>
+    </div>
+    <figure class="tm-fig">
+      <button type="button" class="tm-zoom"><img src="/img/devlogs/2026-11/bedroom.webp" alt="Work-in-progress shots of a child's bedroom with blue striped wallpaper, from early blockout to lit scenes" width="1920" height="1080" loading="lazy"></button>
+      <figcaption>The bedroom's progress so far. Tap to view full size.</figcaption>
+    </figure>
+    <div class="tm-prose">
+      <p>With me taking a bit of a break from Lanky (who was already around two weeks of work on their own!), I wanted to do some environment work and put a few of the skills I mentioned earlier into practice, mainly <strong>vertex painting</strong> and building an environment myself, since I'm not usually an environment artist.</p>
+      <p>I started by finding some good references for children's bedrooms, going for that <em>Monsters, Inc.</em> vibe, and gave my fictional main character a bit of a backstory. It's very vague, but it helps with the creative process.</p>
+      <p>I made sure to get the <strong>"big shapes"</strong> in first and textured the walls, floor and ceiling. After that, I worked on smaller props like the cupboard and desk, trying to create visual <strong>"zones"</strong> for your eye to focus on. The whole time, I kept updating the room in Godot so I could see it from the camera's view.</p>
+      <p>I'm in the middle of refining the bedroom and those zones now, and it <em>should</em> (should being the key word) be finished by the next TMAJ.</p>
+    </div>
+  </section>
+
+  <section class="tm-sec" id="workflow">
+    <div class="sh">
+      <span class="ico"><svg viewBox="0 0 24 24"><path d="M13 2L4 14h6l-1 8 9-12h-6z"/></svg></span>
+      <div><h2>Brad Speeds Up His Workflow <span class="tm-sub">(and Other Bits)</span></h2></div>
+    </div>
+    <div class="tm-prose">
+      <p><strong>Godot loves Blender!</strong> I already thought it was awesome that Blender has a file type that works so nicely with Godot, mainly because it keeps the Blender origin point. But I only learned this week that you can just throw your Blender file straight <strong>inside</strong> the Godot project, and it updates in Godot every time you save?! Amazing. Really loving Godot for that.</p>
+      <p>Another thing I did this week was convert my textures from separate maps to the <strong>ORM format</strong>. For those of you with better things to do than learn 3D terminology: most textured 3D models use a bunch of different maps that each do a different job. For example, a roughness map controls how shiny an object is, and a metallic map changes how light reflects off it. An ORM map merges three of these (AO, Roughness and Metallic) into one, so our games run just a little bit smoother!</p>
+      <p>This month I also splashed out on a nice <strong>Wacom Cintiq drawing tablet with a touch screen!</strong> I'm not just mentioning that to flex (okay, maybe a little). I found out the touch didn't have navigation controls in Substance Painter or Blender, the two programs I use the most. I looked for a solution <strong>EVERYWHERE</strong> but couldn't find one, so after hours of searching, I vibe coded a little piece of software to make it work.</p>
+      <p>With one glaring bug I won't mention (because I'm sure I'll fix it one day), it works! I'm not releasing it any time soon, but when Jake sets up a place for us to share some free 3D models and add-ons, we might pop it on there.</p>
+    </div>
+  </section>
+
+  <section class="tm-sec" id="brad-out">
+    <div class="sh">
+      <span class="ico"><svg viewBox="0 0 24 24"><path d="M4 4h16v11H9l-5 4z"/></svg></span>
+      <div><h2>That's All From Me!</h2></div>
+    </div>
+    <div class="tm-prose">
+      <p>With Brad talking this entire time (and still talking right now), we could probably rename this to <em>This Month at Bradley</em>, huh? TMAB does have a nice ring to it...</p>
+      <p>But as much as I'd love to keep rambling about cloth sims and bedroom zones, I've hogged the mic for long enough. Thanks for sticking with me this far, and if you've got any questions about Lanky, the bedroom or that touch tool, feel free to drop them below!</p>
+      <p>Now it's time to pass the script over to <strong>Jake</strong>, so he can show off the awesome little prototype he's been playing with!</p>
+    </div>
+  </section>
+
+  <section class="tm-sec" id="godot">
+    <div class="sh">
+      <span class="ico"><svg viewBox="0 0 24 24"><path d="M4 7h12V4l5 5-5 5v-3H4zM20 17H8v3l-5-5 5-5v3h12z"/></svg></span>
+      <div><h2>Moving from Unreal to Godot</h2></div>
+    </div>
+    <figure class="tm-fig">
+      <button type="button" class="tm-zoom"><img src="/img/devlogs/2026-11/godot-unreal.webp" alt="The Godot editor fading into the Unreal Engine editor" width="1920" height="1080" loading="lazy"></button>
+      <figcaption>Godot on the left, Unreal on the right. Tap to view full size.</figcaption>
+    </figure>
+    <div class="tm-prose">
+      <p>Hey everyone, and welcome to the "Jake Talks About Code" part of the new TMAJ format! Don't worry, I won't keep you too long. I'm just going to go over our recent code decisions and give a quick overview of the test project I've been experimenting with.</p>
+      <p>The biggest code decision this month was our move from Unreal to Godot. This was mainly brought on by Epic announcing that Unreal Engine 6 will officially scrap Blueprints and C++ and require developers to move to their new Verse system. If you didn't know, I develop exclusively using Blueprints, so this was a massive blow to me, and we knew we had to find a solution.</p>
+      <p>You might be thinking, "Can't you just stay on Unreal Engine 5 and not move to 6?" Technically, yes. However, we'd rather not stay on software that will slowly become outdated. So we knew we needed a new engine, and after looking at the options on the market, we landed on Godot.</p>
+      <p>There was one problem with Godot: it doesn't have a native visual scripting system like Blueprints. To solve this, we decided to build on our earlier research into AI and start using Claude as a code assist tool to help me bridge the gap between the two engines. We will only use Claude for code assistance and early programmer art placeholders, which Brad will replace long before release. Just to repeat, there will be no AI art in any of our shipped projects.</p>
+    </div>
+  </section>
+
+  <section class="tm-sec" id="zombies">
+    <div class="sh">
+      <span class="ico"><svg viewBox="0 0 24 24"><path d="M11 2h2v3.1A7 7 0 0 1 18.9 11H22v2h-3.1A7 7 0 0 1 13 18.9V22h-2v-3.1A7 7 0 0 1 5.1 13H2v-2h3.1A7 7 0 0 1 11 5.1zm1 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 3a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg></span>
+      <div><h2>Experimental Zombies Prototype</h2></div>
+    </div>
+    <figure class="tm-fig">
+      <button type="button" class="tm-zoom"><img src="/img/devlogs/2026-11/zombies.webp" alt="Zombies prototype screenshots, from grey blockout to a polished lab level with robot enemies" width="1920" height="1080" loading="lazy"></button>
+      <figcaption>From grey blockout to polish pass. Tap to view full size.</figcaption>
+    </figure>
+    <div class="tm-prose">
+      <p>Now onto the meat of what I've been doing this month. We decided it would be a good idea for me to make a small game prototype in Godot with Claude's help. That way I could get to grips with how things work, while also testing out ideas and mechanics that might not work in Godot or that Claude might not be able to help me with.</p>
+      <p>I decided to try making a simple little COD Zombies-style game so I could experiment with enemy AI, first-person controls, animation, and maybe even get it working in multiplayer through Steam.</p>
+      <p>I won't lie, I started off pretty slow. I got some rough gameplay design notes down and played around in Godot, learning how to add objects to a scene, give them scripts, and so on. Quite a few beginner Godot tutorials on YouTube helped me get up to speed.</p>
+      <p>Over the first few weeks, I worked with Claude to implement the basic mechanics you'd expect in a first-person horde shooter: a basic weapon, health and stamina, a rough map layout, and simple pathfinding enemies that spawn into the map.</p>
+      <p>Once the basics were slotting into place, I did a proper polish pass on the game. I added models and sounds from asset packs, as well as some basic animations for the weapons, player and enemies, so the game looked a bit more alive and a little less like a grey blockout.</p>
+      <p>Finally, Claude helped me get Steam multiplayer working so I could check that the mechanics I was testing would also work over a network.</p>
+    </div>
+    <div class="tm-below">
+      <div class="tm-video" data-yt="1FRsk_eEBqw">
+        <button type="button" class="tm-play" aria-label="Play video: Zombies prototype gameplay">
+          <img src="/img/devlogs/2026-11/zombies-poster.webp" alt="" width="720" height="720" loading="lazy">
+          <span class="tm-pbtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+        </button>
+        <a class="tm-yt" href="https://www.youtube.com/shorts/1FRsk_eEBqw" target="_blank" rel="noopener">Zombies gameplay &middot; Watch on YouTube &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="tm-sec tm-signoff" id="signoff">
+    <div class="sh">
+      <span class="ico"><svg viewBox="0 0 24 24"><path d="M5 2h2v20H5zM8 3h11l-2.5 4.5L19 12H8z"/></svg></span>
+      <div><h2>Sign-off</h2></div>
+    </div>
+    <div class="tm-prose">
+      <p>And with that, we've reached the end of the first TMAJ! Overall, I'd say we're both pleased with our experience of working with Godot, and it's given us the confidence to carry on with it instead of Unreal Engine.</p>
+      <p>As for the projects we've worked on while experimenting with Godot, we haven't yet decided which ones, if any, will become something we actually release. So take what we've shared here as a peek behind the curtain, not a roadmap. Once we've decided what our next game will be, we'll make sure to let everyone know properly.</p>
+      <p>In the meantime, we'll still be working on stuff in the background. Brad will still be around posting on our socials, and of course we'll be back next month with a new TMAJ to fill you in on what we've been up to. Thanks so much for following our crazy game dev journey. We hope you're all doing well, and as always...</p>
+    </div>
+    <div class="tm-bye">
+      <span class="tm-avs"><img src="/img/bradley.webp" alt="" width="48" height="48"><img src="/img/jake.webp" alt="" width="48" height="48"></span>
+      <div><strong>Have a good one!</strong><span>JaB Signing off.</span></div>
+    </div>
+  </section>
+
+  <div class="dl-more">
+    <strong>Got questions?</strong>
+    <span>Come chat with us in the JaB Arcade Discord.</span>
+    <a class="btn" href="https://discord.gg/TVny644Y8V" target="_blank" rel="noopener"><svg class="bi" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg>Open the Discord</a>
+  </div>
+
+  <a class="back tm-backlink" href="/devlogs/">&larr; Back to all dev logs</a>
+</main>
+
+<footer>
+  <div class="wrap">&copy; 2026 JaB Arcade. All rights reserved.</div>
+</footer>
+<script>
+(function(){
+  /* videos: show our own poster, load YouTube (no-cookie) only when someone presses play */
+  [].slice.call(document.querySelectorAll('.tm-video')).forEach(function(v){
+    v.querySelector('.tm-play').addEventListener('click',function(){
+      var f=document.createElement('iframe');
+      f.src='https://www.youtube-nocookie.com/embed/'+v.dataset.yt+'?autoplay=1&rel=0&playsinline=1';
+      f.title=this.getAttribute('aria-label').replace('Play video: ','');
+      f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
+      f.allowFullscreen=true;
+      this.replaceWith(f);
+    });
+  });
+  /* images: tap to view full size */
+  var imgs=[].slice.call(document.querySelectorAll('.tm-zoom img'));if(!imgs.length)return;
+  var lb=document.createElement('div');lb.className='lb';lb.hidden=true;
+  lb.innerHTML='<img alt=""><button type="button" class="x" aria-label="Close">Close</button><button type="button" class="pv" aria-label="Previous">&larr;</button><button type="button" class="nx" aria-label="Next">&rarr;</button>';
+  document.body.appendChild(lb);var big=lb.querySelector('img'),i=0;
+  function show(n){i=(n+imgs.length)%imgs.length;big.src=imgs[i].src;big.alt=imgs[i].alt;lb.hidden=false;}
+  imgs.forEach(function(im,n){im.parentNode.addEventListener('click',function(){show(n)});});
+  lb.addEventListener('click',function(e){if(e.target.classList.contains('nx'))show(i+1);else if(e.target.classList.contains('pv'))show(i-1);else lb.hidden=true;});
+  document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='Escape')lb.hidden=true;if(e.key==='ArrowRight')show(i+1);if(e.key==='ArrowLeft')show(i-1);});
+})();
+</script>
+<script src="/site.js"></script>
+</body>
+</html>
