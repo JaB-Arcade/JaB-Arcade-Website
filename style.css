@@ -254,6 +254,10 @@ header .hd{pointer-events:auto;max-width:1140px;padding-inline:28px;background:v
 .news strong{font-family:var(--display);font-size:1.25rem}
 .news .ds{color:var(--muted);font-size:.88rem}
 .news .go{font-family:var(--display);color:var(--red);font-size:.88rem;transition:transform .2s;display:inline-block}
+.news.stack{background:var(--panel)}
+.news.stack img{height:auto;min-height:0;aspect-ratio:16/9}
+.news.stack::after{display:none}
+.news.stack .news-body{position:static;text-shadow:none}
 .news:hover{border-color:var(--red);transform:translateY(-3px)}
 .news:hover img{transform:scale(1.04)}
 .news:hover .go{transform:translateX(5px)}

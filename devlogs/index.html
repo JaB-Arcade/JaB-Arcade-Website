@@ -41,9 +41,18 @@
       <span class="ico"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M9 11h7M9 14h7M9 17h5" stroke="#c0281c" stroke-width="1.6"/></svg></span>
       <div><h2>Dev Logs</h2></div>
     </div>
-    <p class="lead-in">Check what we've been up to. Tap one to read it full size.</p>
-    <div id="latest"></div>
+    <p class="lead-in">Check what we've been up to.</p>
+    <a class="tm-card" href="/devlogs/2026-11/">
+      <span class="media"><img src="/img/devlogs/2026-11/thumbnail.webp" alt="" width="1280" height="720"></span>
+      <span class="info">
+        <span class="tag">New &middot; Monthly</span>
+        <h3>This Month at JaB: November 2026</h3>
+        <p>Lanky, a child's bedroom, our move from Unreal to Godot and a zombies prototype.</p>
+        <span class="go">Read it &rarr;</span>
+      </span>
+    </a>
     <h3 class="dl-archive">Archive</h3>
+    <p class="lead-in">Our old weekly dev logs. Tap one to read it full size.</p>
     <div class="dl-grid" id="grid"></div>
     <div class="dl-more">
       <strong>Wanna see further back?</strong>
@@ -68,10 +77,9 @@ var LOGS=[{"d": "2026-11-02", "x": "2117346480843284806", "w": "October 26 - Nov
       '<div class="dl-info">'+(big?'<span class="tag">Latest</span>':'')+'<h4>'+l.w+'</h4><span class="dl-posted">Posted '+fmt(l.d)+'</span>'+t+
       '<div class="dl-links"><button type="button" class="more dl-open" data-i="'+i+'">Full size</button><a class="more" href="https://x.com/JaBArcade/status/'+l.x+'" target="_blank" rel="noopener">View on X &rarr;</a></div></div></article>';
   }
-  document.getElementById('latest').innerHTML=card(LOGS[0],0,true);
   var MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
   var out='',last='';
-  LOGS.slice(1).forEach(function(l,k){var p=l.d.split('-'),m=MONTHS[+p[1]-1]+' '+p[0];if(m!==last){out+='<h4 class="dl-month">'+m+'</h4>';last=m;}out+=card(l,k+1,false);});
+  LOGS.forEach(function(l,k){var p=l.d.split('-'),m=MONTHS[+p[1]-1]+' '+p[0];if(m!==last){out+='<h4 class="dl-month">'+m+'</h4>';last=m;}out+=card(l,k,false);});
   document.getElementById('grid').innerHTML=out;
   var lb=document.createElement('div');lb.className='lb';lb.hidden=true;
   lb.innerHTML='<img alt=""><button type="button" class="x" aria-label="Close">Close</button><button type="button" class="pv" aria-label="Newer">&larr;</button><button type="button" class="nx" aria-label="Older">&rarr;</button>';
