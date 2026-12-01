@@ -409,16 +409,14 @@ main img.loading{opacity:0}
 /* banner: a big version of the section heading (red disc, title, red lead-in rule) on the maroon band */
 .tm-hero{position:relative}
 .tm-hero .wrap{position:relative;padding-block:56px 8px;display:grid;gap:18px}
-.tm-banner{display:grid;grid-template-columns:auto 1fr auto;gap:22px;align-items:center}
+.tm-banner{display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center}
 .tm-disc{width:104px;height:104px;border-radius:50%;background:var(--red);display:grid;place-items:center;box-shadow:0 0 0 6px rgba(192,40,28,.2),0 14px 30px -12px #000;transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
-.tm-disc img{width:72%}
+.tm-disc img{width:88%;transform:translate(1.6%,.9%)} /* the artwork is weighted left, so nudge it to look centred */
 .tm-banner:hover .tm-disc{transform:rotate(-10deg) scale(1.05)}
 .tm-title{display:grid;gap:8px;padding-bottom:14px;background:linear-gradient(var(--red),var(--red)) left bottom/96px 5px no-repeat,linear-gradient(var(--rule),var(--rule)) left bottom/100% 5px no-repeat}
 .tm-title h1{font-size:clamp(1.9rem,6vw,3.3rem)}
 .tm-title .r{color:var(--red)}
-.tm-date{display:grid;justify-items:center;padding:12px 18px;border-radius:12px;background:var(--red);box-shadow:0 4px 0 #7d1a12;font-family:var(--display);line-height:1}
-.tm-date span{font-size:1.5rem;text-transform:uppercase;letter-spacing:.06em}
-.tm-date strong{font-size:.9rem;margin-top:6px;opacity:.85}
+.tm-title .nw{white-space:nowrap}
 .tm-meta{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 22px;color:var(--muted);font-size:.85rem;align-items:center}
 .tm-meta li{display:flex;align-items:center;gap:8px}
 .tm-meta li + li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--red);margin-right:6px}
@@ -473,10 +471,8 @@ main img.loading{opacity:0}
   .tm-video{position:static;max-width:420px}
 }
 @media (max-width:620px){
-  .tm-banner{grid-template-columns:auto 1fr;gap:16px}
+  .tm-banner{gap:16px}
   .tm-disc{width:72px;height:72px}
-  .tm-date{grid-column:1/-1;justify-self:start;display:flex;gap:8px;align-items:baseline;padding:8px 14px}
-  .tm-date strong{margin-top:0}
   .tm-hero .wrap{padding-block:40px 8px}
 }
 

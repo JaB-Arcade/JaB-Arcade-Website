@@ -44,15 +44,13 @@
     <div class="tm-banner">
       <span class="tm-disc"><img src="/img/logo.svg" alt="" width="80" height="80"></span>
       <div class="tm-title">
-        <span class="eyebrow">Monthly dev log &middot; Issue 01</span>
+        <span class="eyebrow">Dev log &middot; <span class="nw">Nov 2026</span></span>
         <h1>This Month at <span class="r">JaB</span></h1>
       </div>
-      <div class="tm-date" aria-label="November 2026"><span>Nov</span><strong>2026</strong></div>
     </div>
     <ul class="tm-meta">
       <li><img src="/img/bradley.webp" alt="" width="28" height="28"><img src="/img/jake.webp" alt="" width="28" height="28">Bradley &amp; Jake</li>
-      <li>Posted 30/11/2026</li>
-      <li>About 8 min read</li>
+      <li>Posted 01/12/2026</li>
     </ul>
   </div>
 </section>
@@ -62,7 +60,8 @@
   <section class="tm-sec" id="intro">
     <div class="tm-prose">
       <p>Hello everyone, and welcome to the very first <strong>This Month at JaB!</strong> We could call it TMAJ... or TMAJaB? Eh, I'll find a prettier way of saying it. Maybe we'll just stick with This Month at JaB, haha.</p>
-      <p>Some of this will be in order, some of it is happening right now, and some of it might have even happened last month! The important thing is we don't tell you that, so we can pretend to be professional, yeah? <em>Oh wait...</em></p>
+      <p>Some of this will be in order, some of it is happening right now, and some of it might have even happened last month! The important thing is we don't tell you that, so we can pretend to be professional, yeah?</p>
+      <p><em>Oh wait...</em></p>
       <p>Anyway... <strong>new website, new format, new opportunities!</strong> We've switched from the old weekly posts to a monthly one so we can include images and really show off how much we actually get done in a month.</p>
       <p>So what have we been up to? Who's writing this? Is anyone actually going to visit the JaB website? All this and more... well, now!</p>
       <p>This month, rather than working as one like we usually do, we've split off into two broad projects both aiming to get to grips with using Godot:</p>
@@ -166,9 +165,9 @@
       <figcaption>Godot on the left, Unreal on the right. Tap to view full size.</figcaption>
     </figure>
     <div class="tm-prose">
-      <p>Hey everyone, and welcome to the "Jake Talks About Code" part of the new TMAJ format! Don't worry, I won't keep you too long. I'm just going to go over our recent code decisions and give a quick overview of the test project I've been experimenting with.</p>
-      <p>The biggest code decision this month was our move from Unreal to Godot. This was mainly brought on by Epic announcing that Unreal Engine 6 will officially scrap Blueprints and C++ and require developers to move to their new Verse system. If you didn't know, I develop exclusively using Blueprints, so this was a massive blow to me, and we knew we had to find a solution.</p>
-      <p>You might be thinking, "Can't you just stay on Unreal Engine 5 and not move to 6?" Technically, yes. However, we'd rather not stay on software that will slowly become outdated. So we knew we needed a new engine, and after looking at the options on the market, we landed on Godot.</p>
+      <p>Hey everyone, and welcome to the <strong>"Jake Talks About Code"</strong> part of the new TMAJ format! Don't worry, I won't keep you too long. I'm just going to go over our recent code decisions and give a quick overview of the test project I've been experimenting with.</p>
+      <p>The biggest code decision this month was our move from Unreal to Godot. This was mainly brought on by Epic announcing that Unreal Engine 6 will officially <strong>scrap Blueprints and C++</strong> and require developers to move to their new Verse system. If you didn't know, I develop exclusively using Blueprints, so this was a massive blow to me, and we knew we had to find a solution.</p>
+      <p>You might be thinking, <strong>"Can't you just stay on Unreal Engine 5 and not move to 6?"</strong> Technically, yes. However, we'd rather not stay on software that will slowly become outdated. So we knew we needed a new engine, and after looking at the options on the market, we landed on Godot.</p>
       <p>There was one problem with Godot: it doesn't have a native visual scripting system like Blueprints. To solve this, we decided to build on our earlier research into AI and start using Claude as a code assist tool to help me bridge the gap between the two engines. We will only use Claude for code assistance and early programmer art placeholders, which Brad will replace long before release. Just to repeat, there will be no AI art in any of our shipped projects.</p>
     </div>
   </section>
@@ -184,10 +183,10 @@
     </figure>
     <div class="tm-prose">
       <p>Now onto the meat of what I've been doing this month. We decided it would be a good idea for me to make a small game prototype in Godot with Claude's help. That way I could get to grips with how things work, while also testing out ideas and mechanics that might not work in Godot or that Claude might not be able to help me with.</p>
-      <p>I decided to try making a simple little COD Zombies-style game so I could experiment with enemy AI, first-person controls, animation, and maybe even get it working in multiplayer through Steam.</p>
+      <p>I decided to try making a simple little <strong>COD Zombies-style game</strong> so I could experiment with enemy AI, first-person controls, animation, and maybe even get it working in multiplayer through Steam.</p>
       <p>I won't lie, I started off pretty slow. I got some rough gameplay design notes down and played around in Godot, learning how to add objects to a scene, give them scripts, and so on. Quite a few beginner Godot tutorials on YouTube helped me get up to speed.</p>
       <p>Over the first few weeks, I worked with Claude to implement the basic mechanics you'd expect in a first-person horde shooter: a basic weapon, health and stamina, a rough map layout, and simple pathfinding enemies that spawn into the map.</p>
-      <p>Once the basics were slotting into place, I did a proper polish pass on the game. I added models and sounds from asset packs, as well as some basic animations for the weapons, player and enemies, so the game looked a bit more alive and a little less like a grey blockout.</p>
+      <p>Once the basics were slotting into place, <strong>I did a proper polish pass on the game.</strong> I added models and sounds from asset packs, as well as some basic animations for the weapons, player and enemies, so the game looked a bit more alive and a little less like a grey blockout.</p>
       <p>Finally, Claude helped me get Steam multiplayer working so I could check that the mechanics I was testing would also work over a network.</p>
     </div>
     <div class="tm-below">
@@ -207,8 +206,8 @@
       <div><h2>Sign-off</h2></div>
     </div>
     <div class="tm-prose">
-      <p>And with that, we've reached the end of the first TMAJ! Overall, I'd say we're both pleased with our experience of working with Godot, and it's given us the confidence to carry on with it instead of Unreal Engine.</p>
-      <p>As for the projects we've worked on while experimenting with Godot, we haven't yet decided which ones, if any, will become something we actually release. So take what we've shared here as a peek behind the curtain, not a roadmap. Once we've decided what our next game will be, we'll make sure to let everyone know properly.</p>
+      <p>And with that, we've reached the end of the first TMAJ! Overall, I'd say we're <strong>both pleased</strong> with our experience of working with Godot, and it's given us the confidence to carry on with it instead of Unreal Engine.</p>
+      <p>As for the projects we've worked on while experimenting with Godot, we haven't yet decided which ones, if any, will become something we actually release. So take what we've shared here as a <strong>peek behind the curtain</strong>, not a roadmap. Once we've decided what our next game will be, we'll make sure to let everyone know properly.</p>
       <p>In the meantime, we'll still be working on stuff in the background. Brad will still be around posting on our socials, and of course we'll be back next month with a new TMAJ to fill you in on what we've been up to. Thanks so much for following our crazy game dev journey. We hope you're all doing well, and as always...</p>
     </div>
     <div class="tm-bye">
